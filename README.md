@@ -1,5 +1,5 @@
 # Progetto Community
-
+![Schermata Home](home.png)
 Applicazione web in **PHP** e **MySQL/MariaDB** con interfaccia realizzata tramite **Bootstrap 5.3.8** (via CDN) e ambiente containerizzato con **Docker**.
 
 ## Funzionalità principali
